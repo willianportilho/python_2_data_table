@@ -9,8 +9,8 @@ def load(path: str) -> pd.DataFrame:
         path (str): The relative or absolute path to the .csv file.
 
     Returns:
-        pd.DataFrame: A pandas DataFrame containing the loaded data if \
-successful, None otherwise.
+        pd.DataFrame: A pandas DataFrame containing the loaded data if
+        successful, None otherwise.
     """
     try:
         if not path.lower().endswith(".csv"):
@@ -30,6 +30,8 @@ successful, None otherwise.
         print(f"Error: The file '{path}' is empty.")
     except pd.errors.ParserError:
         print(f"Error: The file '{path}' is not a valid csv.")
+    except KeyboardInterrupt:
+        print("Process interrupted by user.")
     except Exception as e:
         print(f"An unexpected error occurred: {e}")
     return None
