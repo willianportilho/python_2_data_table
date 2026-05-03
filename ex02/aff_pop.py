@@ -53,7 +53,7 @@ def format_scale(x, _):
         return f'{val:g}M'
     elif x >= 1e3:
         val = x / 1e3
-        return f'{val:g}K'
+        return f'{val:g}k'
     else:
         return f'{x:g}'
 
