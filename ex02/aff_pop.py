@@ -130,6 +130,8 @@ def main():
         display_population_comparison("Brazil", "France")
     except KeyboardInterrupt:
         print("\nProgram interrupted by user. Exiting gracefully.")
+    except Exception as e:
+        print(f"An unexpected error occurred: {e}")
 
 
 if __name__ == "__main__":
