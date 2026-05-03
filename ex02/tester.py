@@ -31,10 +31,13 @@ def run_test_cases():
     print("\n--- Test 5: Small Scale (Palau vs Andorra) ---")
     display_population_comparison("Palau", "Andorra")
 
-    print("\n--- Test 6: Error Handling (Non-existent Country) ---")
-    display_population_comparison("Hallownest", "France")
+    print("\n--- Test 6: Normal Scale (Italy vs Japan) ---")
+    display_population_comparison("Italy", "Japan")
 
     print("\n--- Test 7: Error Handling (Non-existent Country) ---")
+    display_population_comparison("Hallownest", "France")
+
+    print("\n--- Test 8: Error Handling (Non-existent Country) ---")
     display_population_comparison("Brazil", "Pharloom")
 
 
