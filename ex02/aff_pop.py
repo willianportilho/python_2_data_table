@@ -1,6 +1,5 @@
 import matplotlib.pyplot as plt
-from matplotlib.ticker import FuncFormatter
-from matplotlib.ticker import MaxNLocator
+from matplotlib.ticker import FuncFormatter, MaxNLocator
 from load_csv import load
 
 
@@ -34,7 +33,7 @@ def parse_population(value):
         return 0.0
 
 
-def format_millions(x, _):
+def format_scale(x, _):
     """Formats a population value for display on the y-axis.
     Converts large numbers into a more readable format with
     appropriate suffixes (K for thousands, M for millions, B for billions).
@@ -106,7 +105,7 @@ def display_population_comparison(country1: str, country2: str):
         plt.ylabel("Population")
         plt.xticks(years[::40])
         plt.gca().yaxis.set_major_locator(MaxNLocator(nbins=4))
-        plt.gca().yaxis.set_major_formatter(FuncFormatter(format_millions))
+        plt.gca().yaxis.set_major_formatter(FuncFormatter(format_scale))
         plt.legend(loc='lower right')
 
         plt.show()
