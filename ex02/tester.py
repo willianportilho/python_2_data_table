@@ -32,7 +32,10 @@ def run_test_cases():
     display_population_comparison("Palau", "Andorra")
 
     print("\n--- Test 6: Error Handling (Non-existent Country) ---")
-    display_population_comparison("Wakanda", "France")
+    display_population_comparison("Hallownest", "France")
+
+    print("\n--- Test 7: Error Handling (Non-existent Country) ---")
+    display_population_comparison("Brazil", "Pharloom")
 
 
 def main():
